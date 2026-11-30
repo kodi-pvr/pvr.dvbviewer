@@ -1,7 +1,7 @@
 [![License: GPL-2.0-or-later](https://img.shields.io/badge/License-GPL%20v2+-blue.svg)](LICENSE.md)
-[![Build and run tests](https://github.com/kodi-pvr/pvr.dvbviewer/actions/workflows/build.yml/badge.svg?branch=Piers)](https://github.com/kodi-pvr/pvr.dvbviewer/actions/workflows/build.yml)
-[![Build Status](https://dev.azure.com/teamkodi/kodi-pvr/_apis/build/status/kodi-pvr.pvr.dvbviewer?branchName=Piers)](https://dev.azure.com/teamkodi/kodi-pvr/_build/latest?definitionId=83&branchName=Piers)
-[![Build Status](https://jenkins.kodi.tv/view/Addons/job/kodi-pvr/job/pvr.dvbviewer/job/Piers/badge/icon)](https://jenkins.kodi.tv/blue/organizations/jenkins/kodi-pvr%2Fpvr.dvbviewer/branches/)
+[![Build and run tests](https://github.com/kodi-pvr/pvr.dvbviewer/actions/workflows/build.yml/badge.svg?branch=Q)](https://github.com/kodi-pvr/pvr.dvbviewer/actions/workflows/build.yml)
+[![Build Status](https://dev.azure.com/teamkodi/kodi-pvr/_apis/build/status/kodi-pvr.pvr.dvbviewer?branchName=Q)](https://dev.azure.com/teamkodi/kodi-pvr/_build/latest?definitionId=83&branchName=Q)
+[![Build Status](https://jenkins.kodi.tv/view/Addons/job/kodi-pvr/job/pvr.dvbviewer/job/Q/badge/icon)](https://jenkins.kodi.tv/blue/organizations/jenkins/kodi-pvr%2Fpvr.dvbviewer/branches/)
 
 # DVBViewer PVR
 DVBViewer PVR client addon for [Kodi](https://kodi.tv)
@@ -17,7 +17,7 @@ Also make sure you follow this README from the branch in question.
 ### Linux
 
 1. `git clone --branch master https://github.com/xbmc/xbmc.git`
-2. `git clone --branch Nexus https://github.com/kodi-pvr/pvr.dvbviewer.git`
+2. `git clone --branch Q https://github.com/kodi-pvr/pvr.dvbviewer.git`
 3. `cd pvr.dvbviewer && mkdir build && cd build`
 4. `cmake -DADDONS_TO_BUILD=pvr.dvbviewer -DADDON_SRC_PREFIX=../.. -DCMAKE_BUILD_TYPE=Debug -DCMAKE_INSTALL_PREFIX=../../xbmc/addons -DPACKAGE_ZIP=1 ../../cmake/addons`
 5. `make`
