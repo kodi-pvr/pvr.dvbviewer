@@ -34,6 +34,7 @@ bool Timer::updateFrom(const Timer &other)
   TIMER_UPDATE_MEMBER(channel);
   TIMER_UPDATE_MEMBER(priority);
   TIMER_UPDATE_MEMBER(title);
+  TIMER_UPDATE_MEMBER(recordingId);
   TIMER_UPDATE_MEMBER(recfolder);
   TIMER_UPDATE_MEMBER(start);
   TIMER_UPDATE_MEMBER(end);
@@ -42,7 +43,6 @@ bool Timer::updateFrom(const Timer &other)
   TIMER_UPDATE_MEMBER(weekdays);
   TIMER_UPDATE_MEMBER(realStart);
   TIMER_UPDATE_MEMBER(state);
-  TIMER_UPDATE_MEMBER(recId);
   return updated;
 }
 
@@ -52,13 +52,13 @@ bool Timer::isScheduled() const
       || state == PVR_TIMER_STATE_RECORDING;
 }
 
-bool Timer::isRunning(const std::time_t *now, const std::string *channelName) const
+bool Timer::isRunning(const std::time_t *now, const std::string *recId) const
 {
   if (!isScheduled())
     return false;
   if (now && !(start <= *now && *now <= end))
     return false;
-  if (channelName && channel->name != *channelName)
+  if (recId && !recordingId.empty() && recordingId != *recId)
     return false;
   return true;
 }
@@ -483,6 +483,7 @@ Timers::Error Timers::ParseTimerFrom(const TiXmlElement *xml, unsigned int pos,
 
   XMLUtils::GetUInt(xml,   "ID",    timer.backendId);
   XMLUtils::GetString(xml, "Descr", timer.title);
+  XMLUtils::GetString(xml, "RecID", timer.recordingId);
 
   //TODO: DMS 2.0.4.17 adds the EPGID. do the search with that
   uint64_t backendId = 0;
@@ -514,7 +515,6 @@ Timers::Error Timers::ParseTimerFrom(const TiXmlElement *xml, unsigned int pos,
     startDate = stat->Attribute("StartTime");
     timer.realStart = ParseDateTime(startDate, false);
   }
-  XMLUtils::GetString(xml, "RecID", timer.recId);
 
   xml->QueryUnsignedAttribute("PreEPG",  &timer.marginStart);
   xml->QueryUnsignedAttribute("PostEPG", &timer.marginEnd);
