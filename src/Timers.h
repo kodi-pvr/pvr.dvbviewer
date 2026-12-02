@@ -50,7 +50,7 @@ public:
   Timer() = default;
   bool updateFrom(const Timer &other);
   bool isScheduled() const;
-  bool isRunning(const std::time_t *now, const std::string *channelName = nullptr) const;
+  bool isRunning(const std::time_t *now, const std::string *recId = nullptr) const;
 
   bool operator!=(const Timer &other) const
   {
@@ -72,6 +72,7 @@ public:
 
   int         priority = 0;
   std::string title;
+  std::string recordingId; // id of the recording written by this timer. empty unless recording
   // index to recfolders or -1 for automatic
   int         recfolder = -1; //TODO add method for resyncing
 
@@ -83,7 +84,6 @@ public:
   unsigned int weekdays;
   std::time_t  realStart = 0; // real start time. only available if timer is running.
                               // might differ from start if added in the middle of a show
-  std::string  recId; // id of the recording written by this timer
 
   std::string source; // holds autotimer.title if created by an autotimer
 

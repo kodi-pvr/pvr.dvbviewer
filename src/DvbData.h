@@ -25,7 +25,7 @@
 #include <thread>
 
 // minimum version required
-#define DMS_MIN_VERSION 3, 0, 0, 0
+#define DMS_MIN_VERSION 3, 0, 2, 0
 
 #define DMS_MIN_VERSION_NUM DMS_VERSION_NUM2(DMS_MIN_VERSION)
 #define DMS_MIN_VERSION_STR DMS_VERSION_STR2(DMS_MIN_VERSION)
