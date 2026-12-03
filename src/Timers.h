@@ -50,8 +50,7 @@ public:
   Timer() = default;
   bool updateFrom(const Timer &other);
   bool isScheduled() const;
-  bool isRunning(const std::time_t *now, const std::string *channelName = nullptr,
-      const std::string *recId = nullptr) const;
+  bool isRunning(const std::time_t *now) const;
 
   bool operator!=(const Timer &other) const
   {
