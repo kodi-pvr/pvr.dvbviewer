@@ -51,11 +51,14 @@ bool Timer::isScheduled() const
       || state == PVR_TIMER_STATE_RECORDING;
 }
 
-bool Timer::isRunning(const std::time_t *now, const std::string *recId) const
+bool Timer::isRunning(const std::time_t *now, const std::string *channelName,
+    const std::string *recId) const
 {
   if (!isScheduled())
     return false;
   if (now && !(start <= *now && *now <= end))
+    return false;
+  if (channelName && channel->name != *channelName)
     return false;
   if (recId && !recordingId.empty() && recordingId != *recId)
     return false;
