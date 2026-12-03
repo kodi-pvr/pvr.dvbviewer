@@ -828,10 +828,11 @@ bool Dvb::OpenRecordedStream(const kodi::addon::PVRRecording& recinfo)
   if (m_settings.m_recordingTranscoding == Transcoding::OFF)
   {
     std::time_t now = std::time(nullptr);
+    const std::string channelName = recinfo.GetChannelName();
     const std::string recordingId = recinfo.GetRecordingId();
     auto timer = m_timers.GetTimer([&](const Timer &timer)
         {
-          return timer.isRunning(&now, &recordingId);
+          return timer.isRunning(&now, &channelName, &recordingId);
         });
     if (timer)
       startEndTimes = std::make_pair(timer->realStart, timer->end);
