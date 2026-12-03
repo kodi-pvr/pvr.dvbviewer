@@ -50,7 +50,7 @@ public:
   Timer() = default;
   bool updateFrom(const Timer &other);
   bool isScheduled() const;
-  bool isRunning(const std::time_t *now, const std::string *channelName = nullptr) const;
+  bool isRunning(const std::time_t *now) const;
 
   bool operator!=(const Timer &other) const
   {
@@ -72,6 +72,7 @@ public:
 
   int         priority = 0;
   std::string title;
+  std::string recordingId; // id of the recording written by this timer. empty unless recording
   // index to recfolders or -1 for automatic
   int         recfolder = -1; //TODO add method for resyncing
 
