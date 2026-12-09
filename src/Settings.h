@@ -84,9 +84,12 @@ private:
 public:
   /* PVR settings */
   std::string    m_hostname = DEFAULT_HOST;
-  int            m_webPort  = DEFAULT_WEB_PORT;
+  int            m_port = DEFAULT_WEB_PORT;
+  std::string    m_path;
   std::string    m_username;
   std::string    m_password;
+  bool           m_useHTTPS = false;
+  bool           m_verifyPeer = true;
   int            m_profileId = 0;
   bool           m_useWoL = false;
   std::string    m_mac;
