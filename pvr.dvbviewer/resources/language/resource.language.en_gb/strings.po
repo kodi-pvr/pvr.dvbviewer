@@ -54,9 +54,7 @@ msgctxt "#30005"
 msgid "MAC address"
 msgstr ""
 
-msgctxt "#30006"
-msgid "Profile ID"
-msgstr ""
+#empty strings from id 30006 to 30006
 
 msgctxt "#30007"
 msgid "Path"
@@ -120,7 +118,11 @@ msgctxt "#30042"
 msgid "Stream read chunk size (0 for Kodi's default)"
 msgstr ""
 
-#empty strings from id 30043 to 30049
+msgctxt "#30043"
+msgid "Profile ID (for server-side playback state storage)"
+msgstr ""
+
+#empty strings from id 30044 to 30049
 
 msgctxt "#30050"
 msgid "Group recordings"
