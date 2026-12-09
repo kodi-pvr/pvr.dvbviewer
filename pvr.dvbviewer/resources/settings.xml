@@ -3,7 +3,7 @@
   <section id="pvr.dvbviewer">
     <!-- general -->
     <category id="general" label="30100">
-      <group id="1" label="30100">
+      <group id="1" label="30116">
         <setting id="host" type="string" label="30000">
           <level>0</level>
           <default>127.0.0.1</default>
@@ -37,6 +37,14 @@
             <hidden>true</hidden>
           </control>
         </setting>
+        <setting id="path" type="string" label="30007">
+          <level>2</level>
+          <default></default>
+          <constraints>
+            <allowempty>true</allowempty>
+          </constraints>
+          <control type="edit" format="string" />
+        </setting>
 
         <setting id="profileid" type="integer" label="30006">
           <visible>false</visible>
@@ -53,7 +61,23 @@
         </setting>
       </group>
 
-      <group id="2" label="30110">
+      <group id="2" label="30115">
+        <setting id="usehttps" type="boolean" label="30008">
+          <level>2</level>
+          <default>false</default>
+          <control type="toggle" />
+        </setting>
+        <setting id="verifypeer" type="boolean" label="30009">
+          <level>2</level>
+          <default>true</default>
+          <dependencies>
+            <dependency type="enable" setting="usehttps">true</dependency>
+          </dependencies>
+          <control type="toggle" />
+        </setting>
+      </group>
+
+      <group id="3" label="30110">
         <setting id="usewol" type="boolean" label="30004">
           <level>1</level>
           <default>false</default>
