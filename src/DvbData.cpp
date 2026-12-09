@@ -219,9 +219,7 @@ PVR_ERROR Dvb::GetBackendVersion(std::string& version)
 
 PVR_ERROR Dvb::GetBackendHostname(std::string& hostname)
 {
-  hostname = StringUtils::Format("%s:%u", m_settings.m_hostname.c_str(),
-      m_settings.m_webPort);
-
+  hostname = m_settings.m_hostname;
   if (!IsConnected())
     hostname += " (Not connected!)";
   return PVR_ERROR_NO_ERROR;
@@ -229,7 +227,7 @@ PVR_ERROR Dvb::GetBackendHostname(std::string& hostname)
 
 PVR_ERROR Dvb::GetConnectionString(std::string& connection)
 {
-  connection = m_settings.m_hostname;
+  connection = m_settings.BaseURL(false);
   return PVR_ERROR_NO_ERROR;
 }
 
@@ -1236,6 +1234,8 @@ std::unique_ptr<Dvb::httpResponse> Dvb::OpenFromAPI(const char* format, va_list 
   if (!m_settings.m_username.empty() && !m_settings.m_password.empty())
     res->file.CURLAddOption(ADDON_CURL_OPTION_CREDENTIALS,
         m_settings.m_username, m_settings.m_password);
+  if (!m_settings.m_verifyPeer)
+    res->file.CURLAddOption(ADDON_CURL_OPTION_PROTOCOL, "verifypeer", "false");
 
   /*
    * FIXME
@@ -1763,5 +1763,7 @@ std::string Dvb::BuildURL(const char* path, ...)
   va_start(argList, path);
   url += StringUtils::FormatV(path, argList);
   va_end(argList);
+  if (!m_settings.m_verifyPeer)
+    url += "|verifypeer=false";
   return url;
 }

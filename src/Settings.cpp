@@ -18,6 +18,12 @@
 using namespace dvbviewer;
 using namespace kodi::tools;
 
+static std::string NormalizePath(std::string path)
+{
+  StringUtils::Trim(path, "/");
+  return path.empty() ? "/" : "/" + path + "/";
+}
+
 Settings::Settings()
 {
   ResetBackendSettings();
@@ -30,12 +36,13 @@ void Settings::ReadFromKodi()
 {
   if (!kodi::addon::CheckSettingString("host", m_hostname))
     m_hostname = DEFAULT_HOST;
-
-  if (!kodi::addon::CheckSettingInt("webport", m_webPort))
-    m_webPort = DEFAULT_WEB_PORT;
-
+  if (!kodi::addon::CheckSettingInt("webport", m_port))
+    m_port = DEFAULT_WEB_PORT;
+  m_path = NormalizePath(kodi::addon::GetSettingString("path"));
   m_username = kodi::addon::GetSettingString("user");
   m_password = kodi::addon::GetSettingString("pass");
+  m_useHTTPS = kodi::addon::GetSettingBoolean("usehttps");
+  m_verifyPeer = kodi::addon::GetSettingBoolean("verifypeer");
   m_profileId = kodi::addon::GetSettingInt("profileid");
   m_useWoL = kodi::addon::GetSettingBoolean("usewol");
   m_mac = kodi::addon::GetSettingString("mac");
@@ -66,9 +73,12 @@ void Settings::ReadFromKodi()
   /* Log the current settings for debugging purposes */
   /* general tab */
   kodi::Log(ADDON_LOG_DEBUG, "DVBViewer Addon Configuration options");
-  kodi::Log(ADDON_LOG_DEBUG, "Backend: http://%s:%d/", m_hostname.c_str(), m_webPort);
+  kodi::Log(ADDON_LOG_DEBUG, "Backend: %s://%s:%d%s", m_useHTTPS ? "https" : "http",
+      m_hostname.c_str(), m_port, m_path.c_str());
   if (!m_username.empty() && !m_password.empty())
     kodi::Log(ADDON_LOG_DEBUG, "Login credentials: %s/PASSWORD", m_username.c_str());
+  if (m_useHTTPS)
+    kodi::Log(ADDON_LOG_DEBUG, "Verify peer certificate: %s", m_verifyPeer ? "yes" : "no");
   kodi::Log(ADDON_LOG_DEBUG, "Profile ID: %d", m_profileId);
   if (m_useWoL)
     kodi::Log(ADDON_LOG_DEBUG, "WoL MAC: %s", m_mac.c_str());
@@ -108,22 +118,37 @@ ADDON_STATUS Settings::SetValue(const std::string name, const kodi::addon::CSett
 {
   if (name == "host")
   {
-    if (m_hostname.compare(value.GetString()) != 0)
+    if (m_hostname != value.GetString())
       return ADDON_STATUS_NEED_RESTART;
   }
   else if (name == "webport")
   {
-    if (m_webPort != value.GetInt())
+    if (m_port != value.GetInt())
+      return ADDON_STATUS_NEED_RESTART;
+  }
+  else if (name == "path")
+  {
+    if (m_path != NormalizePath(value.GetString()))
       return ADDON_STATUS_NEED_RESTART;
   }
   else if (name == "user")
   {
-    if (m_username.compare(value.GetString()) != 0)
+    if (m_username != value.GetString())
       return ADDON_STATUS_NEED_RESTART;
   }
   else if (name == "pass")
   {
-    if (m_password.compare(value.GetString()) != 0)
+    if (m_password != value.GetString())
+      return ADDON_STATUS_NEED_RESTART;
+  }
+  else if (name == "usehttps")
+  {
+    if (m_useHTTPS != value.GetBoolean())
+      return ADDON_STATUS_NEED_RESTART;
+  }
+  else if (name == "verifypeer")
+  {
+    if (m_verifyPeer != value.GetBoolean())
       return ADDON_STATUS_NEED_RESTART;
   }
   else if (name == "profileid")
@@ -151,7 +176,7 @@ ADDON_STATUS Settings::SetValue(const std::string name, const kodi::addon::CSett
   }
   else if (name == "favouritesfile")
   {
-    if (m_favouritesFile.compare(value.GetString()) != 0)
+    if (m_favouritesFile != value.GetString())
       return ADDON_STATUS_NEED_RESTART;
   }
   else if (name == "timeshift")
@@ -248,8 +273,8 @@ std::string Settings::BaseURL(bool credentials) const
       ? StringUtils::Format("%s:%s@", URLEncode(m_username).c_str(),
           URLEncode(m_password).c_str())
       : "";
-  return StringUtils::Format("http://%s%s:%u/", auth.c_str(),
-      m_hostname.c_str(), m_webPort);
+  return StringUtils::Format("%s://%s%s:%u%s", m_useHTTPS ? "https" : "http",
+      auth.c_str(), m_hostname.c_str(), m_port, m_path.c_str());
 }
 
 /***************************************************************************
