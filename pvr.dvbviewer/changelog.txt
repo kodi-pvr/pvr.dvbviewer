@@ -1,3 +1,13 @@
+v22.4.0
+- Require DMS 3.0.2 or later
+- Add settings levels
+- Expose profile id setting
+- Reorganize web interface settings
+- Support custom web interface paths
+- Add HTTPS support
+- Listen for Kodi's OnSystemWake event
+- Fix matching ongoing timers by recording ID when available
+
 v22.3.2
 - Updated translations
 - Updated build instructions
