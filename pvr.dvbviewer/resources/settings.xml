@@ -45,20 +45,6 @@
           </constraints>
           <control type="edit" format="string" />
         </setting>
-
-        <setting id="profileid" type="integer" label="30006">
-          <visible>false</visible>
-          <level>3</level>
-          <default>0</default>
-          <constraints>
-            <minimum>0</minimum>
-            <step>1</step>
-            <maximum>10</maximum>
-          </constraints>
-          <control type="slider" format="integer">
-            <popup>true</popup>
-          </control>
-        </setting>
       </group>
 
       <group id="2" label="30115">
@@ -322,6 +308,18 @@
           <control type="slider" format="integer">
             <popup>true</popup>
             <formatlabel>14049</formatlabel>
+          </control>
+        </setting>
+        <setting id="profileid" type="integer" label="30043">
+          <level>3</level>
+          <default>0</default>
+          <constraints>
+            <minimum>0</minimum>
+            <step>1</step>
+            <maximum>10</maximum>
+          </constraints>
+          <control type="slider" format="integer">
+            <popup>true</popup>
           </control>
         </setting>
       </group>
