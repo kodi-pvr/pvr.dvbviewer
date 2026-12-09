@@ -20,7 +20,7 @@
           <control type="edit" format="integer" />
         </setting>
         <setting id="user" type="string" label="30002">
-          <level>0</level>
+          <level>1</level>
           <default></default>
           <constraints>
             <allowempty>true</allowempty>
@@ -28,7 +28,7 @@
           <control type="edit" format="string" />
         </setting>
         <setting id="pass" type="string" label="30003">
-          <level>0</level>
+          <level>1</level>
           <default></default>
           <constraints>
             <allowempty>true</allowempty>
@@ -37,9 +37,10 @@
             <hidden>true</hidden>
           </control>
         </setting>
+
         <setting id="profileid" type="integer" label="30006">
           <visible>false</visible>
-          <level>0</level>
+          <level>3</level>
           <default>0</default>
           <constraints>
             <minimum>0</minimum>
@@ -54,12 +55,12 @@
 
       <group id="2" label="30110">
         <setting id="usewol" type="boolean" label="30004">
-          <level>0</level>
+          <level>1</level>
           <default>false</default>
           <control type="toggle" />
         </setting>
         <setting id="mac" type="string" label="30005">
-          <level>0</level>
+          <level>1</level>
           <default></default>
           <constraints>
             <allowempty>true</allowempty>
@@ -81,7 +82,7 @@
           <control type="toggle" />
         </setting>
         <setting id="usefavouritesfile" type="boolean" label="30011">
-          <level>0</level>
+          <level>2</level>
           <default>false</default>
           <dependencies>
             <dependency type="enable" setting="usefavourites">true</dependency>
@@ -89,7 +90,7 @@
           <control type="toggle" />
         </setting>
         <setting id="favouritesfile" type="path" label="30012">
-          <level>0</level>
+          <level>2</level>
           <default></default>
           <constraints>
             <allowempty>true</allowempty>
@@ -137,7 +138,7 @@
 
       <group id="3" label="30114">
         <setting id="transcoding" type="integer" label="30070">
-          <level>0</level>
+          <level>1</level>
           <default>0</default>
           <constraints>
             <options>
@@ -150,7 +151,7 @@
           <control type="list" format="integer" />
         </setting>
         <setting id="transcodingparams" type="string" label="30077">
-          <level>0</level>
+          <level>1</level>
           <default></default>
           <constraints>
             <allowempty>true</allowempty>
@@ -186,12 +187,12 @@
 
       <group id="2" label="30113">
         <setting id="edl" type="boolean" label="30080">
-          <level>0</level>
+          <level>1</level>
           <default>false</default>
           <control type="toggle" />
         </setting>
         <setting id="edl_padding_start" type="integer" label="30081">
-          <level>0</level>
+          <level>1</level>
           <default>0</default>
           <constraints>
             <minimum>-10000</minimum>
@@ -207,7 +208,7 @@
           </control>
         </setting>
         <setting id="edl_padding_stop" type="integer" label="30082">
-          <level>0</level>
+          <level>1</level>
           <default>0</default>
           <constraints>
             <minimum>-10000</minimum>
@@ -226,7 +227,7 @@
 
       <group id="3" label="30114">
         <setting id="recording_transcoding" type="integer" label="30070">
-          <level>0</level>
+          <level>1</level>
           <default>0</default>
           <constraints>
             <options>
@@ -239,7 +240,7 @@
           <control type="list" format="integer" />
         </setting>
         <setting id="recording_transcodingparams" type="string" label="30077">
-          <level>0</level>
+          <level>1</level>
           <default></default>
           <constraints>
             <allowempty>true</allowempty>
@@ -256,7 +257,7 @@
     <category id="advanced" label="30101">
       <group id="1" label="30100">
         <setting id="prependoutline" type="integer" label="30060">
-          <level>0</level>
+          <level>2</level>
           <default>1</default>
           <constraints>
             <options>
@@ -269,12 +270,12 @@
           <control type="list" format="integer" />
         </setting>
         <setting id="lowperformance" type="boolean" label="30040">
-          <level>0</level>
+          <level>2</level>
           <default>false</default>
           <control type="toggle" />
         </setting>
         <setting id="readtimeout" type="integer" label="30041">
-          <level>0</level>
+          <level>2</level>
           <default>0</default>
           <constraints>
             <minimum>0</minimum>
@@ -287,7 +288,7 @@
           </control>
         </setting>
         <setting id="stream_readchunksize" type="integer" label="30042">
-          <level>0</level>
+          <level>3</level>
           <default>0</default>
           <constraints>
             <minimum>0</minimum>
