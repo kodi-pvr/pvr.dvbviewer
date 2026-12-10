@@ -5,7 +5,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: KODI Main\n"
-"Report-Msgid-Bugs-To: translations@kodi.tv\n"
+"Report-Msgid-Bugs-To: https://github.com/xbmc/xbmc/issues/\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "PO-Revision-Date: 2025-07-28 01:31+0000\n"
 "Last-Translator: Heiko Berner <berner.h@gmail.com>\n"
@@ -29,13 +29,14 @@ msgctxt "Addon Disclaimer"
 msgid "The authors are in no way responsible for failed recordings, incorrect timers, wasted hours, or any other undesirable effects."
 msgstr "Hierdie is onstabiele sagteware! Die outeurs is op geen manier verantwoordelik vir gefaalde opnames, inkorrekte tydhouers, vermorsde ure, of enige ander ongewensde effekte."
 
+# settings labels
 msgctxt "#30000"
-msgid "DVBViewer Media Server IP Address"
-msgstr "DVBViewer Media Server IP Adres"
+msgid "Hostname"
+msgstr ""
 
 msgctxt "#30001"
-msgid "Webinterface Port"
-msgstr "Webkoppelvlak Poort"
+msgid "Port"
+msgstr ""
 
 msgctxt "#30002"
 msgid "Username"
@@ -53,9 +54,18 @@ msgctxt "#30005"
 msgid "MAC address"
 msgstr "MAC-adres"
 
-msgctxt "#30006"
-msgid "Profile ID"
-msgstr "Profiel ID"
+# empty strings from id 30006 to 30006
+msgctxt "#30007"
+msgid "Path"
+msgstr ""
+
+msgctxt "#30008"
+msgid "Use HTTPS"
+msgstr ""
+
+msgctxt "#30009"
+msgid "Verify certificate"
+msgstr ""
 
 msgctxt "#30010"
 msgid "Use favourites instead of channel list"
@@ -100,6 +110,10 @@ msgstr "Pasgemaakte Live TV tydverstreke (0 om verstek te gebruik)"
 msgctxt "#30042"
 msgid "Stream read chunk size (0 for Kodi's default)"
 msgstr "Stroom lees stuk grootte (0 vir Kodi se verstek)"
+
+msgctxt "#30043"
+msgid "Profile ID (for server-side playback state storage)"
+msgstr ""
 
 msgctxt "#30050"
 msgid "Group recordings"
@@ -225,6 +239,14 @@ msgctxt "#30114"
 msgid "Transcoding"
 msgstr "Transkodering"
 
+msgctxt "#30115"
+msgid "HTTPS"
+msgstr ""
+
+msgctxt "#30116"
+msgid "DVBViewer Media Server Web Interface"
+msgstr ""
+
 msgctxt "#30400"
 msgid "Default"
 msgstr "Verstek"
@@ -336,6 +358,18 @@ msgstr "Kan nie gebruiker data vanaf die agtergrondprogram terugkry nie"
 msgctxt "#30516"
 msgid "Unable to parse user data from the backend"
 msgstr "Kan nie gebruiker data vanaf die agtergrondprogram verwerk nie"
+
+#~ msgctxt "#30000"
+#~ msgid "DVBViewer Media Server IP Address"
+#~ msgstr "DVBViewer Media Server IP Adres"
+
+#~ msgctxt "#30001"
+#~ msgid "Webinterface Port"
+#~ msgstr "Webkoppelvlak Poort"
+
+#~ msgctxt "#30006"
+#~ msgid "Profile ID"
+#~ msgstr "Profiel ID"
 
 #~ msgctxt "#30511"
 #~ msgid "EDL support requires DVBViewer Media Server %s or higher"

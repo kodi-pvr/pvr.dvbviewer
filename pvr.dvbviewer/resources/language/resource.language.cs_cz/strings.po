@@ -5,7 +5,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: KODI Main\n"
-"Report-Msgid-Bugs-To: translations@kodi.tv\n"
+"Report-Msgid-Bugs-To: https://github.com/xbmc/xbmc/issues/\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "PO-Revision-Date: 2026-07-06 15:50+0000\n"
 "Last-Translator: Michal Várady <miko.vaji@gmail.com>\n"
@@ -29,13 +29,14 @@ msgctxt "Addon Disclaimer"
 msgid "The authors are in no way responsible for failed recordings, incorrect timers, wasted hours, or any other undesirable effects."
 msgstr "Autoři nenesou žádnou odpovědnost za neúspěšná nahrávání, nesprávné časovače, ztracený čas ani jakékoli jiné nežádoucí následky."
 
+# settings labels
 msgctxt "#30000"
-msgid "DVBViewer Media Server IP Address"
-msgstr "IP adresa DVBViewer Media Serveru"
+msgid "Hostname"
+msgstr ""
 
 msgctxt "#30001"
-msgid "Webinterface Port"
-msgstr "Port webového rozhraní"
+msgid "Port"
+msgstr ""
 
 msgctxt "#30002"
 msgid "Username"
@@ -53,9 +54,18 @@ msgctxt "#30005"
 msgid "MAC address"
 msgstr "Adresa MAC"
 
-msgctxt "#30006"
-msgid "Profile ID"
-msgstr "ID profilu"
+# empty strings from id 30006 to 30006
+msgctxt "#30007"
+msgid "Path"
+msgstr ""
+
+msgctxt "#30008"
+msgid "Use HTTPS"
+msgstr ""
+
+msgctxt "#30009"
+msgid "Verify certificate"
+msgstr ""
 
 msgctxt "#30010"
 msgid "Use favourites instead of channel list"
@@ -100,6 +110,10 @@ msgstr "Vlastní časový limit živé TV (0 pro použití výchozího)"
 msgctxt "#30042"
 msgid "Stream read chunk size (0 for Kodi's default)"
 msgstr "Velikost bloku pro čtení streamu (0 pro výchozí hodnotu Kodi)"
+
+msgctxt "#30043"
+msgid "Profile ID (for server-side playback state storage)"
+msgstr ""
 
 msgctxt "#30050"
 msgid "Group recordings"
@@ -225,6 +239,14 @@ msgctxt "#30114"
 msgid "Transcoding"
 msgstr "Překódování"
 
+msgctxt "#30115"
+msgid "HTTPS"
+msgstr ""
+
+msgctxt "#30116"
+msgid "DVBViewer Media Server Web Interface"
+msgstr ""
+
 msgctxt "#30400"
 msgid "Default"
 msgstr "Výchozí"
@@ -336,6 +358,18 @@ msgstr "Nelze načíst data uživatele z backendu"
 msgctxt "#30516"
 msgid "Unable to parse user data from the backend"
 msgstr "Nelze zpracovat data uživatele z backendu"
+
+#~ msgctxt "#30000"
+#~ msgid "DVBViewer Media Server IP Address"
+#~ msgstr "IP adresa DVBViewer Media Serveru"
+
+#~ msgctxt "#30001"
+#~ msgid "Webinterface Port"
+#~ msgstr "Port webového rozhraní"
+
+#~ msgctxt "#30006"
+#~ msgid "Profile ID"
+#~ msgstr "ID profilu"
 
 #~ msgctxt "#30511"
 #~ msgid "EDL support requires DVBViewer Media Server %s or higher"

@@ -5,9 +5,9 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: KODI Main\n"
-"Report-Msgid-Bugs-To: translations@kodi.tv\n"
+"Report-Msgid-Bugs-To: https://github.com/xbmc/xbmc/issues/\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"PO-Revision-Date: 2025-07-28 01:31+0000\n"
+"PO-Revision-Date: 2026-12-09 22:15+0000\n"
 "Last-Translator: Xean <xeanhort007@gmail.com>\n"
 "Language-Team: Catalan (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-pvr-clients/pvr-dvbviewer/ca_es/>\n"
 "Language: ca_es\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.12.2\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 msgctxt "Addon Summary"
 msgid "Kodi's frontend for DVBViewer"
@@ -31,12 +31,12 @@ msgstr "Aquest és programari inestable! Els autors no són de cap manera respon
 
 # settings labels
 msgctxt "#30000"
-msgid "DVBViewer Media Server IP Address"
+msgid "Hostname"
 msgstr ""
 
 msgctxt "#30001"
-msgid "Webinterface Port"
-msgstr "Port de la interfície web"
+msgid "Port"
+msgstr ""
 
 msgctxt "#30002"
 msgid "Username"
@@ -48,14 +48,23 @@ msgstr "Contrasenya"
 
 msgctxt "#30004"
 msgid "Use Wake-on-LAN to wake up service"
-msgstr ""
+msgstr "Utilitza Wake-on-LAN per despertar el servei"
 
 msgctxt "#30005"
 msgid "MAC address"
 msgstr "Adreça MAC"
 
-msgctxt "#30006"
-msgid "Profile ID"
+# empty strings from id 30006 to 30006
+msgctxt "#30007"
+msgid "Path"
+msgstr ""
+
+msgctxt "#30008"
+msgid "Use HTTPS"
+msgstr ""
+
+msgctxt "#30009"
+msgid "Verify certificate"
 msgstr ""
 
 msgctxt "#30010"
@@ -96,10 +105,14 @@ msgstr "Habilita el mode de baix rendiment (inhabilita logotips i miniatures)"
 
 msgctxt "#30041"
 msgid "Custom Live TV timeout (0 to use default)"
-msgstr ""
+msgstr "Temps d'espera personalitzat de la TV en directe (0 per utilitzar el predeterminat)"
 
 msgctxt "#30042"
 msgid "Stream read chunk size (0 for Kodi's default)"
+msgstr "Mida dels trossos de lectura de la transmissió (0 per al valor predeterminat de Kodi)"
+
+msgctxt "#30043"
+msgid "Profile ID (for server-side playback state storage)"
 msgstr ""
 
 msgctxt "#30050"
@@ -177,20 +190,20 @@ msgstr "FLV"
 # empty strings from id 30075 to 30076
 msgctxt "#30077"
 msgid "Transcoding URL parameters"
-msgstr ""
+msgstr "Paràmetres d'URL de la transcodificació"
 
 # empty strings from id 30078 to 30079
 msgctxt "#30080"
 msgid "Enable EDL support"
-msgstr ""
+msgstr "Habilita la compatibilitat amb EDL"
 
 msgctxt "#30081"
 msgid "Start time padding"
-msgstr ""
+msgstr "Temps extra a l'inici"
 
 msgctxt "#30082"
 msgid "Stop time padding"
-msgstr ""
+msgstr "Temps extra al final"
 
 msgctxt "#30100"
 msgid "General"
@@ -212,7 +225,7 @@ msgstr "TV en directe"
 # subsection labels
 msgctxt "#30110"
 msgid "Wake-on-LAN"
-msgstr ""
+msgstr "Wake-on-LAN"
 
 msgctxt "#30111"
 msgid "Favourites"
@@ -224,10 +237,18 @@ msgstr "Salts en el temps"
 
 msgctxt "#30113"
 msgid "Edit Decision List"
-msgstr ""
+msgstr "Llista de decisions d'edició"
 
 msgctxt "#30114"
 msgid "Transcoding"
+msgstr "Transcodificació"
+
+msgctxt "#30115"
+msgid "HTTPS"
+msgstr ""
+
+msgctxt "#30116"
+msgid "DVBViewer Media Server Web Interface"
 msgstr ""
 
 msgctxt "#30400"
@@ -261,7 +282,7 @@ msgstr "Automàtic"
 # empty strings from id 30411 to 30419
 msgctxt "#30420"
 msgid "One time (Scheduled by guide-based timer rule)"
-msgstr ""
+msgstr "Un cop (programat per una regla de temporitzador basada en la guia)"
 
 msgctxt "#30430"
 msgid "Disabled"
@@ -269,25 +290,25 @@ msgstr "Inhabilitat"
 
 msgctxt "#30431"
 msgid "Record if EPG title differs"
-msgstr ""
+msgstr "Enregistra si el títol de la guia és diferent"
 
 msgctxt "#30432"
 msgid "Record if EPG subtitle differs"
-msgstr ""
+msgstr "Enregistra si el subtítol de la guia és diferent"
 
 msgctxt "#30433"
 msgid "Record if EPG title and subtitle differs"
-msgstr ""
+msgstr "Enregistra si el títol i el subtítol de la guia són diferents"
 
 # empty strings from id 30434 to 30499
 # notifications
 msgctxt "#30500"
 msgid "Unable to connect to the DVBViewer Media Server"
-msgstr ""
+msgstr "No s'ha pogut connectar al DVBViewer Media Server"
 
 msgctxt "#30501"
 msgid "DVBViewer Media Server version %s or higher required"
-msgstr ""
+msgstr "Cal la versió %s o superior del DVBViewer Media Server"
 
 msgctxt "#30502"
 msgid "Unable to parse channel list"
@@ -315,32 +336,45 @@ msgstr "Si us plau, restabliu la base de dades EPG i reinicieu Kodi després"
 
 msgctxt "#30508"
 msgid "Favourites contains unresolvable channel: %s"
-msgstr ""
+msgstr "Els preferits contenen un canal que no es pot resoldre: %s"
 
 msgctxt "#30509"
 msgid "Favourites enabled but none defined"
-msgstr ""
+msgstr "Els preferits estan habilitats però no n'hi ha cap de definit"
 
 msgctxt "#30510"
 msgid "The time period cannot span more than 24 hours"
-msgstr ""
+msgstr "El període de temps no pot superar les 24 hores"
 
 msgctxt "#30512"
 msgid "PVR is running with guest permissions"
-msgstr ""
+msgstr "El PVR s'executa amb permisos de convidat"
 
 msgctxt "#30513"
 msgid "Search phrase cannot be empty"
-msgstr ""
+msgstr "La frase de cerca no pot estar buida"
 
 msgctxt "#30514"
 msgid "Timeshift buffer path does not exist"
-msgstr ""
+msgstr "El camí de la memòria intermèdia dels salts en el temps no existeix"
 
 msgctxt "#30515"
 msgid "Unable to retrieve user data from the backend"
-msgstr ""
+msgstr "No s'han pogut obtenir les dades d'usuari del dorsal"
 
 msgctxt "#30516"
 msgid "Unable to parse user data from the backend"
-msgstr ""
+msgstr "No s'han pogut analitzar les dades d'usuari del dorsal"
+
+# settings labels
+#~ msgctxt "#30000"
+#~ msgid "DVBViewer Media Server IP Address"
+#~ msgstr "Adreça IP del DVBViewer Media Server"
+
+#~ msgctxt "#30001"
+#~ msgid "Webinterface Port"
+#~ msgstr "Port de la interfície web"
+
+#~ msgctxt "#30006"
+#~ msgid "Profile ID"
+#~ msgstr "ID del perfil"
