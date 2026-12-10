@@ -5,7 +5,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: KODI Main\n"
-"Report-Msgid-Bugs-To: translations@kodi.tv\n"
+"Report-Msgid-Bugs-To: https://github.com/xbmc/xbmc/issues/\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "PO-Revision-Date: 2025-07-28 01:31+0000\n"
 "Last-Translator: Edson Armando <edsonarmando78@outlook.com>\n"
@@ -29,13 +29,14 @@ msgctxt "Addon Disclaimer"
 msgid "The authors are in no way responsible for failed recordings, incorrect timers, wasted hours, or any other undesirable effects."
 msgstr "¡Esto es software inestable! Los autores no son de ninguna manera responsables por grabaciones fallidas, temporizadores incorrectos, horas perdidas o cualquier otro efecto no deseado."
 
+# settings labels
 msgctxt "#30000"
-msgid "DVBViewer Media Server IP Address"
-msgstr "DVBViewer Media Server dirección IP"
+msgid "Hostname"
+msgstr ""
 
 msgctxt "#30001"
-msgid "Webinterface Port"
-msgstr "Puerto interface web"
+msgid "Port"
+msgstr ""
 
 msgctxt "#30002"
 msgid "Username"
@@ -53,9 +54,18 @@ msgctxt "#30005"
 msgid "MAC address"
 msgstr "Direccion MAC"
 
-msgctxt "#30006"
-msgid "Profile ID"
-msgstr "ID de perfil"
+# empty strings from id 30006 to 30006
+msgctxt "#30007"
+msgid "Path"
+msgstr ""
+
+msgctxt "#30008"
+msgid "Use HTTPS"
+msgstr ""
+
+msgctxt "#30009"
+msgid "Verify certificate"
+msgstr ""
 
 msgctxt "#30010"
 msgid "Use favourites instead of channel list"
@@ -100,6 +110,10 @@ msgstr "Tiempo de espera de TV en vivo personalizado (0 para utilizar predetermi
 msgctxt "#30042"
 msgid "Stream read chunk size (0 for Kodi's default)"
 msgstr "Tamaño de bloque de lectura de transmisión (0 para utilizar predeterminado de Kodi)"
+
+msgctxt "#30043"
+msgid "Profile ID (for server-side playback state storage)"
+msgstr ""
 
 msgctxt "#30050"
 msgid "Group recordings"
@@ -225,6 +239,14 @@ msgctxt "#30114"
 msgid "Transcoding"
 msgstr "Transcodificación"
 
+msgctxt "#30115"
+msgid "HTTPS"
+msgstr ""
+
+msgctxt "#30116"
+msgid "DVBViewer Media Server Web Interface"
+msgstr ""
+
 msgctxt "#30400"
 msgid "Default"
 msgstr "Por defecto"
@@ -337,6 +359,18 @@ msgstr "No se pudieron obtener datos de usuario del servidor"
 msgctxt "#30516"
 msgid "Unable to parse user data from the backend"
 msgstr "No se pudieron procesar los datos de usuario del servidor"
+
+#~ msgctxt "#30000"
+#~ msgid "DVBViewer Media Server IP Address"
+#~ msgstr "DVBViewer Media Server dirección IP"
+
+#~ msgctxt "#30001"
+#~ msgid "Webinterface Port"
+#~ msgstr "Puerto interface web"
+
+#~ msgctxt "#30006"
+#~ msgid "Profile ID"
+#~ msgstr "ID de perfil"
 
 #~ msgctxt "#30511"
 #~ msgid "EDL support requires DVBViewer Media Server %s or higher"

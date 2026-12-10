@@ -5,7 +5,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: KODI Main\n"
-"Report-Msgid-Bugs-To: translations@kodi.tv\n"
+"Report-Msgid-Bugs-To: https://github.com/xbmc/xbmc/issues/\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "PO-Revision-Date: 2025-07-28 01:31+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
@@ -29,13 +29,14 @@ msgctxt "Addon Disclaimer"
 msgid "The authors are in no way responsible for failed recordings, incorrect timers, wasted hours, or any other undesirable effects."
 msgstr "Este software é instável! Os autores não são de forma alguma responsáveis por gravações falhadas, temporizadores incorretos, horas desperdiçadas ou qualquer outro tipo de efeitos indesejáveis."
 
+# settings labels
 msgctxt "#30000"
-msgid "DVBViewer Media Server IP Address"
-msgstr "Endereço IP do servidor de media DVBViewer"
+msgid "Hostname"
+msgstr ""
 
 msgctxt "#30001"
-msgid "Webinterface Port"
-msgstr "Porta da interface Web"
+msgid "Port"
+msgstr ""
 
 msgctxt "#30002"
 msgid "Username"
@@ -53,9 +54,18 @@ msgctxt "#30005"
 msgid "MAC address"
 msgstr "Endereço de MAC"
 
-msgctxt "#30006"
-msgid "Profile ID"
-msgstr "ID do perfil"
+# empty strings from id 30006 to 30006
+msgctxt "#30007"
+msgid "Path"
+msgstr ""
+
+msgctxt "#30008"
+msgid "Use HTTPS"
+msgstr ""
+
+msgctxt "#30009"
+msgid "Verify certificate"
+msgstr ""
 
 msgctxt "#30010"
 msgid "Use favourites instead of channel list"
@@ -100,6 +110,10 @@ msgstr "Esgotamento por inação do Live TV personalizado (0 para padrão)"
 msgctxt "#30042"
 msgid "Stream read chunk size (0 for Kodi's default)"
 msgstr "Tamanho do pacote de leitura em stream (0 para padrão do Kodi)"
+
+msgctxt "#30043"
+msgid "Profile ID (for server-side playback state storage)"
+msgstr ""
 
 msgctxt "#30050"
 msgid "Group recordings"
@@ -225,6 +239,14 @@ msgctxt "#30114"
 msgid "Transcoding"
 msgstr "A transcodificar"
 
+msgctxt "#30115"
+msgid "HTTPS"
+msgstr ""
+
+msgctxt "#30116"
+msgid "DVBViewer Media Server Web Interface"
+msgstr ""
+
 msgctxt "#30400"
 msgid "Default"
 msgstr "Normal"
@@ -336,6 +358,18 @@ msgstr "Impossível recolher dados do utilizador da infraestrutura"
 msgctxt "#30516"
 msgid "Unable to parse user data from the backend"
 msgstr "Impossível analisar dados do utilizador na infraestrutura"
+
+#~ msgctxt "#30000"
+#~ msgid "DVBViewer Media Server IP Address"
+#~ msgstr "Endereço IP do servidor de media DVBViewer"
+
+#~ msgctxt "#30001"
+#~ msgid "Webinterface Port"
+#~ msgstr "Porta da interface Web"
+
+#~ msgctxt "#30006"
+#~ msgid "Profile ID"
+#~ msgstr "ID do perfil"
 
 #~ msgctxt "#30511"
 #~ msgid "EDL support requires DVBViewer Media Server %s or higher"

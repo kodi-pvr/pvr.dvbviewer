@@ -5,17 +5,17 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: KODI Main\n"
-"Report-Msgid-Bugs-To: translations@kodi.tv\n"
+"Report-Msgid-Bugs-To: https://github.com/xbmc/xbmc/issues/\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"PO-Revision-Date: 2026-03-20 08:13+0000\n"
-"Last-Translator: Pavlo Marianov <acid@jack.kyiv.ua>\n"
+"PO-Revision-Date: 2026-12-09 22:15+0000\n"
+"Last-Translator: Automatic translation add-on <noreply-addon-autotranslate@weblate.org>\n"
 "Language-Team: Ukrainian <https://kodi.weblate.cloud/projects/kodi-add-ons-pvr-clients/pvr-dvbviewer/uk_ua/>\n"
 "Language: uk_ua\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Generator: Weblate 5.16.2\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 msgctxt "Addon Summary"
 msgid "Kodi's frontend for DVBViewer"
@@ -31,12 +31,12 @@ msgstr "Це нестабільна програма! Автори не несу
 
 # settings labels
 msgctxt "#30000"
-msgid "DVBViewer Media Server IP Address"
+msgid "Hostname"
 msgstr ""
 
 msgctxt "#30001"
-msgid "Webinterface Port"
-msgstr "Порт веб-інтерфейсу"
+msgid "Port"
+msgstr ""
 
 msgctxt "#30002"
 msgid "Username"
@@ -54,8 +54,17 @@ msgctxt "#30005"
 msgid "MAC address"
 msgstr "MAC-адреса"
 
-msgctxt "#30006"
-msgid "Profile ID"
+# empty strings from id 30006 to 30006
+msgctxt "#30007"
+msgid "Path"
+msgstr ""
+
+msgctxt "#30008"
+msgid "Use HTTPS"
+msgstr ""
+
+msgctxt "#30009"
+msgid "Verify certificate"
 msgstr ""
 
 msgctxt "#30010"
@@ -100,6 +109,10 @@ msgstr ""
 
 msgctxt "#30042"
 msgid "Stream read chunk size (0 for Kodi's default)"
+msgstr ""
+
+msgctxt "#30043"
+msgid "Profile ID (for server-side playback state storage)"
 msgstr ""
 
 msgctxt "#30050"
@@ -228,6 +241,14 @@ msgstr ""
 
 msgctxt "#30114"
 msgid "Transcoding"
+msgstr "Перекодування"
+
+msgctxt "#30115"
+msgid "HTTPS"
+msgstr ""
+
+msgctxt "#30116"
+msgid "DVBViewer Media Server Web Interface"
 msgstr ""
 
 msgctxt "#30400"
@@ -344,3 +365,7 @@ msgstr ""
 msgctxt "#30516"
 msgid "Unable to parse user data from the backend"
 msgstr ""
+
+#~ msgctxt "#30001"
+#~ msgid "Webinterface Port"
+#~ msgstr "Порт веб-інтерфейсу"

@@ -5,7 +5,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: KODI Main\n"
-"Report-Msgid-Bugs-To: translations@kodi.tv\n"
+"Report-Msgid-Bugs-To: https://github.com/xbmc/xbmc/issues/\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "PO-Revision-Date: 2025-07-28 01:31+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
@@ -31,12 +31,12 @@ msgstr "This is unstable software! The authors are in no way responsible for fai
 
 # settings labels
 msgctxt "#30000"
-msgid "DVBViewer Media Server IP Address"
+msgid "Hostname"
 msgstr ""
 
 msgctxt "#30001"
-msgid "Webinterface Port"
-msgstr "Webinterface Port"
+msgid "Port"
+msgstr ""
 
 msgctxt "#30002"
 msgid "Username"
@@ -54,8 +54,17 @@ msgctxt "#30005"
 msgid "MAC address"
 msgstr "Адрас MAC"
 
-msgctxt "#30006"
-msgid "Profile ID"
+# empty strings from id 30006 to 30006
+msgctxt "#30007"
+msgid "Path"
+msgstr ""
+
+msgctxt "#30008"
+msgid "Use HTTPS"
+msgstr ""
+
+msgctxt "#30009"
+msgid "Verify certificate"
 msgstr ""
 
 # empty strings from id 30007 to 30009
@@ -102,6 +111,10 @@ msgstr ""
 
 msgctxt "#30042"
 msgid "Stream read chunk size (0 for Kodi's default)"
+msgstr ""
+
+msgctxt "#30043"
+msgid "Profile ID (for server-side playback state storage)"
 msgstr ""
 
 # empty strings from id 30043 to 30049
@@ -235,6 +248,14 @@ msgctxt "#30114"
 msgid "Transcoding"
 msgstr ""
 
+msgctxt "#30115"
+msgid "HTTPS"
+msgstr ""
+
+msgctxt "#30116"
+msgid "DVBViewer Media Server Web Interface"
+msgstr ""
+
 msgctxt "#30400"
 msgid "Default"
 msgstr "Прадвызначана"
@@ -349,3 +370,7 @@ msgstr ""
 msgctxt "#30516"
 msgid "Unable to parse user data from the backend"
 msgstr ""
+
+#~ msgctxt "#30001"
+#~ msgid "Webinterface Port"
+#~ msgstr "Webinterface Port"
