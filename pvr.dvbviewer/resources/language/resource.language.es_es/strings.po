@@ -5,17 +5,17 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: KODI Main\n"
-"Report-Msgid-Bugs-To: https://github.com/xbmc/xbmc/issues/\n"
+"Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"PO-Revision-Date: 2025-07-28 01:31+0000\n"
-"Last-Translator: Christian Gade <gade@kodi.tv>\n"
+"PO-Revision-Date: 2026-12-19 11:54+0000\n"
+"Last-Translator: Alfonso Cachero <alfonso.cachero@gmail.com>\n"
 "Language-Team: Spanish (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-pvr-clients/pvr-dvbviewer/es_es/>\n"
 "Language: es_es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.12.2\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "Addon Summary"
 msgid "Kodi's frontend for DVBViewer"
@@ -23,7 +23,7 @@ msgstr "Interfaz de Kodi para DVBViewer"
 
 msgctxt "Addon Description"
 msgid "DVBViewer Media Server; supporting streaming of Live TV & Recordings, EPG, Timers."
-msgstr "DVBViewer Media Server; soporta transmisión de TV en directo y grabaciones, EPG, temporizadores."
+msgstr "DVBViewer Media Server; admite la transmisión de TV en directo y grabaciones, EPG y temporizadores."
 
 msgctxt "Addon Disclaimer"
 msgid "The authors are in no way responsible for failed recordings, incorrect timers, wasted hours, or any other undesirable effects."
@@ -32,11 +32,11 @@ msgstr "Los autores no se responsabilizan en modo alguno de grabaciones fallidas
 # settings labels
 msgctxt "#30000"
 msgid "Hostname"
-msgstr ""
+msgstr "Nombre del equipo"
 
 msgctxt "#30001"
 msgid "Port"
-msgstr ""
+msgstr "Puerto"
 
 msgctxt "#30002"
 msgid "Username"
@@ -57,15 +57,15 @@ msgstr "Dirección MAC"
 # empty strings from id 30006 to 30006
 msgctxt "#30007"
 msgid "Path"
-msgstr ""
+msgstr "Ruta"
 
 msgctxt "#30008"
 msgid "Use HTTPS"
-msgstr ""
+msgstr "Usar HTTPS"
 
 msgctxt "#30009"
 msgid "Verify certificate"
-msgstr ""
+msgstr "Verificar certificado"
 
 msgctxt "#30010"
 msgid "Use favourites instead of channel list"
@@ -89,7 +89,7 @@ msgstr "Ruta del búfer de timeshift"
 
 msgctxt "#30025"
 msgid "Off"
-msgstr "Desactivado"
+msgstr "Apagado"
 
 msgctxt "#30026"
 msgid "On playback"
@@ -113,11 +113,11 @@ msgstr "Tamaño del fragmento de lectura de la transmisión (0 para el valor por
 
 msgctxt "#30043"
 msgid "Profile ID (for server-side playback state storage)"
-msgstr ""
+msgstr "ID Perfil (para el estado del almacenamiento del servidor)"
 
 msgctxt "#30050"
 msgid "Group recordings"
-msgstr "Grabaciones de Grupo"
+msgstr "Grabaciones de grupo"
 
 msgctxt "#30051"
 msgid "disabled"
@@ -173,7 +173,7 @@ msgstr "Habilitar la transcodificación"
 
 msgctxt "#30071"
 msgid "Off"
-msgstr "Desactivado"
+msgstr "Apagado"
 
 msgctxt "#30072"
 msgid "TS"
@@ -217,7 +217,7 @@ msgstr "Grabaciones"
 
 msgctxt "#30103"
 msgid "Live TV"
-msgstr "TV en directo"
+msgstr "TV en Directo"
 
 msgctxt "#30110"
 msgid "Wake-on-LAN"
@@ -241,11 +241,11 @@ msgstr "Transcodificando"
 
 msgctxt "#30115"
 msgid "HTTPS"
-msgstr ""
+msgstr "HTTPS"
 
 msgctxt "#30116"
 msgid "DVBViewer Media Server Web Interface"
-msgstr ""
+msgstr "Interfaz Web del Servidor de Contenido DVBViewer"
 
 msgctxt "#30400"
 msgid "Default"
@@ -297,11 +297,11 @@ msgstr "Grabar si el título y el subtítulo en EPG difiere"
 
 msgctxt "#30500"
 msgid "Unable to connect to the DVBViewer Media Server"
-msgstr "No se puede conectar al Servidor DVBViewer"
+msgstr "No se puede conectar a DVBViewer Media Server"
 
 msgctxt "#30501"
 msgid "DVBViewer Media Server version %s or higher required"
-msgstr "Se requiere una versión 1%s o superior del Servidor DVBViewer"
+msgstr "Se requiere DVBViewer Media Server versión %s o superior"
 
 msgctxt "#30502"
 msgid "Unable to parse channel list"
@@ -325,7 +325,7 @@ msgstr "No se puede leer el listado de temporizadores"
 
 msgctxt "#30507"
 msgid "Please reset the EPG database and restart Kodi afterwards"
-msgstr "Por favor, restablecer la base de datos EPG y reinicie Kodi después"
+msgstr "Restablecer la base de datos de la EPG y después reiniciar Kodi"
 
 msgctxt "#30508"
 msgid "Favourites contains unresolvable channel: %s"
