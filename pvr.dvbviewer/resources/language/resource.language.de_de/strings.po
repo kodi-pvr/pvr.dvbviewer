@@ -5,17 +5,17 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: KODI Main\n"
-"Report-Msgid-Bugs-To: https://github.com/xbmc/xbmc/issues/\n"
+"Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"PO-Revision-Date: 2025-07-28 01:31+0000\n"
-"Last-Translator: Kai Sommerfeld <ksooo@users.noreply.kodi.weblate.cloud>\n"
+"PO-Revision-Date: 2026-12-18 08:17+0000\n"
+"Last-Translator: enterthedragon <julian@hotmail.de>\n"
 "Language-Team: German <https://kodi.weblate.cloud/projects/kodi-add-ons-pvr-clients/pvr-dvbviewer/de_de/>\n"
 "Language: de_de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.12.2\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "Addon Summary"
 msgid "Kodi's frontend for DVBViewer"
@@ -32,11 +32,11 @@ msgstr "Dies ist instabile Software! Die Autoren sind in keiner Weise verantwort
 # settings labels
 msgctxt "#30000"
 msgid "Hostname"
-msgstr ""
+msgstr "Hostname"
 
 msgctxt "#30001"
 msgid "Port"
-msgstr ""
+msgstr "Port"
 
 msgctxt "#30002"
 msgid "Username"
@@ -57,15 +57,15 @@ msgstr "MAC-Adresse"
 # empty strings from id 30006 to 30006
 msgctxt "#30007"
 msgid "Path"
-msgstr ""
+msgstr "Pfad"
 
 msgctxt "#30008"
 msgid "Use HTTPS"
-msgstr ""
+msgstr "HTTPS verwenden"
 
 msgctxt "#30009"
 msgid "Verify certificate"
-msgstr ""
+msgstr "Zertifikat prüfen"
 
 msgctxt "#30010"
 msgid "Use favourites instead of channel list"
@@ -113,7 +113,7 @@ msgstr "Blockgröße beim Streamen (0 für Kodi's Standard)"
 
 msgctxt "#30043"
 msgid "Profile ID (for server-side playback state storage)"
-msgstr ""
+msgstr "Profil-ID (für serverseitige Speicherung des Wiedergabestatus)"
 
 msgctxt "#30050"
 msgid "Group recordings"
@@ -241,11 +241,11 @@ msgstr "Transcodieren"
 
 msgctxt "#30115"
 msgid "HTTPS"
-msgstr ""
+msgstr "HTTPS"
 
 msgctxt "#30116"
 msgid "DVBViewer Media Server Web Interface"
-msgstr ""
+msgstr "Weboberfläche des DVBViewer Media Servers"
 
 msgctxt "#30400"
 msgid "Default"
