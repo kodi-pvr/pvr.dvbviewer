@@ -5,9 +5,9 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: KODI Main\n"
-"Report-Msgid-Bugs-To: https://github.com/xbmc/xbmc/issues/\n"
+"Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"PO-Revision-Date: 2026-12-09 22:15+0000\n"
+"PO-Revision-Date: 2026-12-15 02:18+0000\n"
 "Last-Translator: Xean <xeanhort007@gmail.com>\n"
 "Language-Team: Catalan (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-pvr-clients/pvr-dvbviewer/ca_es/>\n"
 "Language: ca_es\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.12.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "Addon Summary"
 msgid "Kodi's frontend for DVBViewer"
@@ -32,11 +32,11 @@ msgstr "Aquest és programari inestable! Els autors no són de cap manera respon
 # settings labels
 msgctxt "#30000"
 msgid "Hostname"
-msgstr ""
+msgstr "Nom d'amfitrió"
 
 msgctxt "#30001"
 msgid "Port"
-msgstr ""
+msgstr "Port"
 
 msgctxt "#30002"
 msgid "Username"
@@ -57,15 +57,15 @@ msgstr "Adreça MAC"
 # empty strings from id 30006 to 30006
 msgctxt "#30007"
 msgid "Path"
-msgstr ""
+msgstr "Camí"
 
 msgctxt "#30008"
 msgid "Use HTTPS"
-msgstr ""
+msgstr "Utilitza HTTPS"
 
 msgctxt "#30009"
 msgid "Verify certificate"
-msgstr ""
+msgstr "Verifica el certificat"
 
 msgctxt "#30010"
 msgid "Use favourites instead of channel list"
@@ -113,7 +113,7 @@ msgstr "Mida dels trossos de lectura de la transmissió (0 per al valor predeter
 
 msgctxt "#30043"
 msgid "Profile ID (for server-side playback state storage)"
-msgstr ""
+msgstr "Identificador del perfil (per desar l'estat de reproducció al servidor)"
 
 msgctxt "#30050"
 msgid "Group recordings"
@@ -245,11 +245,11 @@ msgstr "Transcodificació"
 
 msgctxt "#30115"
 msgid "HTTPS"
-msgstr ""
+msgstr "HTTPS"
 
 msgctxt "#30116"
 msgid "DVBViewer Media Server Web Interface"
-msgstr ""
+msgstr "Interfície web del DVBViewer Media Server"
 
 msgctxt "#30400"
 msgid "Default"
