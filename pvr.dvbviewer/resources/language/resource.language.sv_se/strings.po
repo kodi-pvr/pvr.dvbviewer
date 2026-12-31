@@ -5,9 +5,9 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: KODI Main\n"
-"Report-Msgid-Bugs-To: https://github.com/xbmc/xbmc/issues/\n"
+"Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"PO-Revision-Date: 2025-07-28 19:47+0000\n"
+"PO-Revision-Date: 2026-12-31 07:54+0000\n"
 "Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
 "Language-Team: Swedish <https://kodi.weblate.cloud/projects/kodi-add-ons-pvr-clients/pvr-dvbviewer/sv_se/>\n"
 "Language: sv_se\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.12.2\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "Addon Summary"
 msgid "Kodi's frontend for DVBViewer"
@@ -23,20 +23,20 @@ msgstr "Kodis gränssnitt för DVBViewer"
 
 msgctxt "Addon Description"
 msgid "DVBViewer Media Server; supporting streaming of Live TV & Recordings, EPG, Timers."
-msgstr "DVBViewer Media Server; stödjer strömning av Live-TV & Inspelningar, EPG, Timers."
+msgstr "DVBViewer Media Server. Stöder strömning av direktsänd tv och inspelningar, EPG och timrar."
 
 msgctxt "Addon Disclaimer"
 msgid "The authors are in no way responsible for failed recordings, incorrect timers, wasted hours, or any other undesirable effects."
-msgstr "Upphovsmännen är inte ansvariga för misslyckade inspelningar, inkorrekta timers, bortslösade timmar, eller några andra oönskade effekter."
+msgstr "Upphovspersonerna kan inte hållas ansvariga för misslyckade inspelningar, felaktiga timrar, bortslösad tid eller andra oönskade effekter."
 
 # settings labels
 msgctxt "#30000"
 msgid "Hostname"
-msgstr ""
+msgstr "Värdnamn"
 
 msgctxt "#30001"
 msgid "Port"
-msgstr ""
+msgstr "Port"
 
 msgctxt "#30002"
 msgid "Username"
@@ -57,19 +57,19 @@ msgstr "MAC-adress"
 # empty strings from id 30006 to 30006
 msgctxt "#30007"
 msgid "Path"
-msgstr ""
+msgstr "Sökväg"
 
 msgctxt "#30008"
 msgid "Use HTTPS"
-msgstr ""
+msgstr "Använd HTTPS"
 
 msgctxt "#30009"
 msgid "Verify certificate"
-msgstr ""
+msgstr "Verifiera certifikat"
 
 msgctxt "#30010"
 msgid "Use favourites instead of channel list"
-msgstr "Använd favoriter istället för kanallista"
+msgstr "Använd favoriter i stället för kanallista"
 
 msgctxt "#30011"
 msgid "Use local favourites file"
@@ -81,11 +81,11 @@ msgstr "Välj filen favourites.xml"
 
 msgctxt "#30020"
 msgid "Enable Timeshift"
-msgstr "Aktivera Timeshift"
+msgstr "Aktivera tidsförskjutning"
 
 msgctxt "#30021"
 msgid "Timeshift buffer path"
-msgstr "Buffertsökväg för Timeshift"
+msgstr "Buffertsökväg för tidsförskjutning"
 
 msgctxt "#30025"
 msgid "Off"
@@ -101,19 +101,19 @@ msgstr "Vid paus"
 
 msgctxt "#30040"
 msgid "Enable low performance mode (disables logos & thumbnails)"
-msgstr "Aktivera lågt prestandaläge (inaktiverar logos & miniatyrbilder)"
+msgstr "Aktivera lågprestandaläge (inaktiverar logotyper och miniatyrbilder)"
 
 msgctxt "#30041"
 msgid "Custom Live TV timeout (0 to use default)"
-msgstr "Anpassad Live-TV timeout (0 för att använda standard)"
+msgstr "Anpassad tidsgräns för direktsänd tv (0 använder standardvärdet)"
 
 msgctxt "#30042"
 msgid "Stream read chunk size (0 for Kodi's default)"
-msgstr "Segmentstorlek på strömläsningar (0 för Kodis standard)"
+msgstr "Blockstorlek vid läsning av ström (0 använder Kodis standardvärde)"
 
 msgctxt "#30043"
 msgid "Profile ID (for server-side playback state storage)"
-msgstr ""
+msgstr "Profil-ID (för lagring av uppspelningsstatus på servern)"
 
 msgctxt "#30050"
 msgid "Group recordings"
@@ -133,7 +133,7 @@ msgstr "efter inspelningsdatum"
 
 msgctxt "#30054"
 msgid "by first letter"
-msgstr "efter första bokstav"
+msgstr "efter första bokstaven"
 
 msgctxt "#30055"
 msgid "by tv channel"
@@ -157,7 +157,7 @@ msgstr "Aldrig"
 
 msgctxt "#30062"
 msgid "In EPG only"
-msgstr "Endast i EPGn"
+msgstr "Endast i EPG"
 
 msgctxt "#30063"
 msgid "In recordings only"
@@ -189,7 +189,7 @@ msgstr "FLV"
 
 msgctxt "#30077"
 msgid "Transcoding URL parameters"
-msgstr "Omkodning, URL parametrar"
+msgstr "URL-parametrar för omkodning"
 
 msgctxt "#30080"
 msgid "Enable EDL support"
@@ -197,11 +197,11 @@ msgstr "Aktivera EDL-stöd"
 
 msgctxt "#30081"
 msgid "Start time padding"
-msgstr "Starttids-utfyllnad"
+msgstr "Utfyllnad före starttid"
 
 msgctxt "#30082"
 msgid "Stop time padding"
-msgstr "Stopptids-utfyllnad"
+msgstr "Utfyllnad efter sluttid"
 
 msgctxt "#30100"
 msgid "General"
@@ -217,7 +217,7 @@ msgstr "Inspelningar"
 
 msgctxt "#30103"
 msgid "Live TV"
-msgstr "Live-TV"
+msgstr "Direktsänd tv"
 
 msgctxt "#30110"
 msgid "Wake-on-LAN"
@@ -229,7 +229,7 @@ msgstr "Favoriter"
 
 msgctxt "#30112"
 msgid "Timeshift"
-msgstr "Tidsskifte"
+msgstr "Tidsförskjutning"
 
 msgctxt "#30113"
 msgid "Edit Decision List"
@@ -237,15 +237,15 @@ msgstr "Redigera beslutslista"
 
 msgctxt "#30114"
 msgid "Transcoding"
-msgstr "Omkodar"
+msgstr "Omkodning"
 
 msgctxt "#30115"
 msgid "HTTPS"
-msgstr ""
+msgstr "HTTPS"
 
 msgctxt "#30116"
 msgid "DVBViewer Media Server Web Interface"
-msgstr ""
+msgstr "DVBViewer Media Servers webbgränssnitt"
 
 msgctxt "#30400"
 msgid "Default"
@@ -301,43 +301,43 @@ msgstr "Misslyckades med att ansluta till DVBViewer Media Server"
 
 msgctxt "#30501"
 msgid "DVBViewer Media Server version %s or higher required"
-msgstr "DVBViewer Media Server version %s eller högre krävs"
+msgstr "DVBViewer Media Server version %s eller senare krävs"
 
 msgctxt "#30502"
 msgid "Unable to parse channel list"
-msgstr "Kunde inte läsa av kanallista"
+msgstr "Kunde inte läsa kanallistan"
 
 msgctxt "#30503"
 msgid "Check Kodi log for more information"
-msgstr "Se Kodi loggen för mer information"
+msgstr "Se Kodis logg för mer information"
 
 msgctxt "#30504"
 msgid "Unable to open local favourites.xml"
-msgstr "Kunde inte öppna lokal favourites.xml"
+msgstr "Kunde inte öppna den lokala filen favourites.xml"
 
 msgctxt "#30505"
 msgid "Unable to parse favourites list"
-msgstr "Kunde inte läsa av favoritlistan"
+msgstr "Kunde inte läsa favoritlistan"
 
 msgctxt "#30506"
 msgid "Unable to parse timer list"
-msgstr "Kunde inte läsa av timerlistan"
+msgstr "Kunde inte läsa timerlistan"
 
 msgctxt "#30507"
 msgid "Please reset the EPG database and restart Kodi afterwards"
-msgstr "Vänligen återställ EPG databasen och starta om Kodi"
+msgstr "Återställ EPG-databasen och starta sedan om Kodi"
 
 msgctxt "#30508"
 msgid "Favourites contains unresolvable channel: %s"
-msgstr "Favoriter innehåller oläsbar kanal: %s"
+msgstr "Favoriter innehåller en kanal som inte kan tolkas: %s"
 
 msgctxt "#30509"
 msgid "Favourites enabled but none defined"
-msgstr "Favoriter aktiverat men ingen definierad"
+msgstr "Favoriter är aktiverade men inga har definierats"
 
 msgctxt "#30510"
 msgid "The time period cannot span more than 24 hours"
-msgstr "Tidsperiodens spann kan inte vara längre än 24 timmar"
+msgstr "Tidsperioden kan inte vara längre än 24 timmar"
 
 msgctxt "#30512"
 msgid "PVR is running with guest permissions"
@@ -345,19 +345,19 @@ msgstr "PVR körs med gästbehörigheter"
 
 msgctxt "#30513"
 msgid "Search phrase cannot be empty"
-msgstr "Sökfras kan inte vara tom"
+msgstr "Sökfrasen kan inte vara tom"
 
 msgctxt "#30514"
 msgid "Timeshift buffer path does not exist"
-msgstr "Sökvägen för Tidsskifte-buffert existerar inte"
+msgstr "Sökvägen för tidsförskjutningsbufferten finns inte"
 
 msgctxt "#30515"
 msgid "Unable to retrieve user data from the backend"
-msgstr "Det gick inte att hämta användardata från backenden"
+msgstr "Det gick inte att hämta användardata från bakänden"
 
 msgctxt "#30516"
 msgid "Unable to parse user data from the backend"
-msgstr "Det gick inte att analysera användardata från backend"
+msgstr "Det gick inte att tolka användardata från bakänden"
 
 #~ msgctxt "#30000"
 #~ msgid "DVBViewer Media Server IP Address"
