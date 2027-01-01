@@ -76,6 +76,11 @@ void TimeshiftBuffer::DoReadWrite()
   while (m_running)
   {
     ssize_t read = m_strReader->ReadData(buffer, sizeof(buffer));
+    if (read <= 0)
+    {
+      kodi::Log(ADDON_LOG_INFO, "Timeshift: Stream ended");
+      break;
+    }
 
     // don't handle any errors here, assume write fully succeeds
     ssize_t write = m_filebufferWriteHandle.Write(buffer, read);
