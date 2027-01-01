@@ -10,6 +10,8 @@
 
 #include "IStreamReader.h"
 
+#include <string>
+
 namespace dvbviewer ATTR_DLL_LOCAL
 {
 
@@ -34,6 +36,10 @@ public:
   bool IsTimeshifting() override;
 
 private:
+  void CreateHandle();
+
+  const std::string m_streamURL;
+  const int m_readTimeout;
   kodi::vfs::CFile m_streamHandle;
   std::time_t m_start = time(nullptr);
 };
